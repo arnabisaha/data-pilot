@@ -1,5 +1,15 @@
 # Getting Started
 
+### To create React project using nextJs
+```shell
+npx create-next-app@latest
+```
+
+### To start frontend server
+```shell
+npm run dev
+```
+
 ### Reference Documentation
 For further reference, please consider the following sections:
 
